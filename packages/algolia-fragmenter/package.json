@@ -41,7 +41,7 @@
     "@tryghost/algolia-html-extractor": "workspace:^"
   },
   "devDependencies": {
-    "@types/node": "26.6.10",
+    "@types/node": "26.6.11",
     "typescript": "7.0.2"
   }
 }
