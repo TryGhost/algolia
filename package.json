@@ -28,13 +28,13 @@
   "devDependencies": {
     "@nx/js": "24.0.7",
     "@types/semver": "7.8.0",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "nx": "24.0.7",
     "oxfmt": "0.79.0",
     "oxlint": "1.94.0",
     "semver": "7.8.6",
     "vite": "8.3.8",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "packageManager": "pnpm@12.21.0+sha512.66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0"
 }
