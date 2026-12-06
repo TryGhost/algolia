@@ -30,8 +30,8 @@
     "@types/semver": "7.8.0",
     "@vitest/coverage-v8": "5.1.2",
     "nx": "24.1.0",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "semver": "7.8.6",
     "vite": "8.4.1",
     "vitest": "5.1.2"
