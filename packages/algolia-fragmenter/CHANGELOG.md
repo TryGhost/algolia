@@ -1,3 +1,9 @@
+## 0.4.4 (2026-12-07)
+
+### 🧱 Updated Dependencies
+
+- Updated @tryghost/algolia-html-extractor to 0.1.2
+
 ## 0.4.3 (2026-11-11)
 
 ### 🩹 Fixes
