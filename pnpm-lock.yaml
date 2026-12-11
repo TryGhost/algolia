@@ -231,8 +231,8 @@ importers:
         specifier: workspace:^
         version: link:../algolia-indexer
       '@tryghost/content-api':
-        specifier: 1.12.15
-        version: 1.12.15(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0)
+        specifier: 1.12.16
+        version: 1.12.16(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0)
       '@tryghost/errors':
         specifier: 3.4.8
         version: 3.4.8
@@ -2540,8 +2540,8 @@ packages:
   '@so-ric/colorspace@1.1.6':
     resolution: {integrity: sha512-/KiKkpHNOBgkFJwu9sh48LkHSMYGyuTcSFK/qMBdnOAlrRJzRSXAOFB5qwzaVQuDl8wAvHVMkaASQDReTahxuw==}
 
-  '@tryghost/content-api@1.12.15':
-    resolution: {integrity: sha512-R0sHW50CtaKEKnmvLcaej8MNY86NgipNqDbIIwcb017kHPAaqUzE6C3d6x3d0PhqtVS60wBR7Z+FGqCbcXSypA==}
+  '@tryghost/content-api@1.12.16':
+    resolution: {integrity: sha512-2CmAL3XPZCTDFw929KpBYIE5jqM46wP9Ff3BD0swWwKrW8RwU1ZVnDNIPP6zgwwRCYLfOQi/tS3lqDU9nA7paQ==}
 
   '@tryghost/errors@3.4.8':
     resolution: {integrity: sha512-wRQPjb0TuTW6ROexYKEevbePGHQTY443pTJO3/3EDZlxzWLizdP64EkL0pVh+9Y9E/wfRdyqIjzECc5+rxhTDQ==}
@@ -2989,8 +2989,8 @@ packages:
   avvio@9.3.1:
     resolution: {integrity: sha512-QyTKW61/qlba+cUQBm/sT9X8lri4UdomqSDwCnrnj1IvLVDRRiXRkz4CgBRWB+/cmfC7SK5WQc8T1vSdGvaUcQ==}
 
-  axios@1.21.1:
-    resolution: {integrity: sha512-6eI5Q/Y4u/Um9dDlsRoq5pY2rxnUTv+L4PpLitnbk/i4jb3MxLZ5CsN5Ih3IysbeRYK4pR+P7qfMsOQl9fwwFQ==}
+  axios@1.22.0:
+    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
   b4a@1.9.1:
     resolution: {integrity: sha512-wQ4kgHP47WD4hWCOU8O5F+uqRpalCJLHxWmuY8KSjg2TttSIe7UP/MRvXHQi7jiV5B6N0aVWnMEZed0rDYtGdg==}
@@ -5193,10 +5193,6 @@ packages:
   proxy-addr@2.0.8:
     resolution: {integrity: sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ==}
     engines: {node: '>= 0.10'}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   pump@1.0.3:
     resolution: {integrity: sha512-8k0JupWme55+9tCVE+FS5ULT3K6AbgqrGa58lTT49RpyfwwcGedHqaC5LlQNdEAumn/wFsu6aPwkuPMioy8kqw==}
@@ -8427,9 +8423,9 @@ snapshots:
       color: 5.0.3
       text-hex: 1.0.0
 
-  '@tryghost/content-api@1.12.15(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0)':
+  '@tryghost/content-api@1.12.16(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0)':
     dependencies:
-      axios: 1.21.1(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0)
+      axios: 1.22.0(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0)
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -8863,12 +8859,11 @@ snapshots:
       '@fastify/error': 4.3.0
       fastq: 1.20.3
 
-  axios@1.21.1(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0):
+  axios@1.22.0(debug@4.4.3(supports-color@11.0.0))(supports-color@11.0.0):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3(supports-color@11.0.0))
       form-data: 4.0.6
       https-proxy-agent: 5.0.1(supports-color@11.0.0)
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -11319,8 +11314,6 @@ snapshots:
     dependencies:
       forwarded: 0.2.0
       ipaddr.js: 1.9.1
-
-  proxy-from-env@2.1.0: {}
 
   pump@1.0.3:
     dependencies:
