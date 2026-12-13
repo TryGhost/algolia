@@ -36,7 +36,7 @@
     "algoliasearch": "5.65.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "typescript": "7.0.2"
   }
 }
