@@ -308,8 +308,8 @@ importers:
         specifier: 0.28.2
         version: 0.28.2
       netlify-cli:
-        specifier: 27.26.0
-        version: 27.26.0(@types/node@26.6.12)(bare-buffer@3.7.4)(picomatch@4.0.7)(supports-color@11.0.0)
+        specifier: 27.27.0
+        version: 27.27.0(@types/node@26.6.12)(bare-buffer@3.7.4)(picomatch@4.0.7)(supports-color@11.0.0)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -4764,8 +4764,8 @@ packages:
     resolution: {integrity: sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==}
     engines: {node: '>=18'}
 
-  netlify-cli@27.26.0:
-    resolution: {integrity: sha512-P7a0DLNR3UDzQI8dF4l+TEcorfEDUWptGb7GlGKLuYykjLfdoGbeZkOeY/l9mDDi3GHGvTMyReVzPeAhZwl4zg==}
+  netlify-cli@27.27.0:
+    resolution: {integrity: sha512-32kkcz98wVXrp9oh/KXiamS0kuMoWiJlawVCBotPxAR1g8mriAiMT/vbIHL/Wa9VZ9/n4IB+naLoMjd0t6Jyjw==}
     engines: {node: '>=22.13.0'}
     hasBin: true
 
@@ -10663,7 +10663,7 @@ snapshots:
     dependencies:
       content-type: 2.1.0
 
-  netlify-cli@27.26.0(@types/node@26.6.12)(bare-buffer@3.7.4)(picomatch@4.0.7)(supports-color@11.0.0):
+  netlify-cli@27.27.0(@types/node@26.6.12)(bare-buffer@3.7.4)(picomatch@4.0.7)(supports-color@11.0.0):
     dependencies:
       '@fastify/static': 10.1.12
       '@inquirer/prompts': 8.8.2(@types/node@26.6.12)
