@@ -33,7 +33,7 @@
     "access": "public"
   },
   "dependencies": {
-    "algoliasearch": "5.67.0"
+    "algoliasearch": "5.68.0"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
