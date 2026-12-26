@@ -50,7 +50,7 @@
     "@types/node": "26.6.12",
     "esbuild": "0.28.2",
     "netlify-cli": "27.33.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "@tryghost/algolia-fragmenter": "workspace:^",
