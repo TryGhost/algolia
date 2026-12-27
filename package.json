@@ -26,10 +26,10 @@
     "ship:major": "pnpm ship major"
   },
   "devDependencies": {
-    "@nx/js": "24.2.0",
+    "@nx/js": "24.2.1",
     "@types/semver": "7.8.0",
     "@vitest/coverage-v8": "5.1.2",
-    "nx": "24.1.1",
+    "nx": "24.2.1",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
     "semver": "7.8.6",
